@@ -1,0 +1,28 @@
+body{
+    background-color: aqua;
+}
+.nombre{
+    background-color: chartreuse;
+}
+.contenido{
+    background-color: blueviolet;
+}
+        .menu {
+            width: 200px;
+            background-color: #9bc4fe;
+            padding: 20px;
+        }
+
+        /* Ahora usamos <a> como botón */
+        .menu a {
+
+            text-decoration: none;
+            padding: 12px;
+            margin: 10px 0;
+            background: linear-gradient(to left, #d2271a, #6e3636);
+            color: rgb(0, 0, 0);
+            border-radius: 8px;
+            text-align: center;
+            font-size: 16px;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
